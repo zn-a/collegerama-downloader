@@ -18,6 +18,12 @@ Run the script with a Collegerama lecture URL:
 python collegerama.py "COLLEGERAMA_URL"
 ```
 
+To download every lecture of a course, pass the course URL instead:
+
+```powershell
+python collegerama.py "https://collegeramavideoportal.tudelft.nl/catalogue/XXXXX"
+```
+
 Follow the instructions in the browser window to log in with your TU Delft account if prompted.
 
 ## Disclaimer
