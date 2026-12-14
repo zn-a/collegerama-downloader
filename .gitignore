@@ -3,6 +3,9 @@ token.txt
 .env
 .env.*
 
+# Browser profile and authentication state
+browser-profile/
+
 # Downloaded lectures and temporary files
 lectures/
 work/
